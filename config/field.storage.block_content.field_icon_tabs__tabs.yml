@@ -6,6 +6,8 @@ dependencies:
     - block_content
     - entity_reference_revisions
     - paragraphs
+_core:
+  default_config_hash: Qp28jBqBiw0wyhHlaIgc1Bro2lqarTY2JExZHA_SAY0
 id: block_content.field_icon_tabs__tabs
 field_name: field_icon_tabs__tabs
 entity_type: block_content

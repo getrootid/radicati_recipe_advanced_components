@@ -6,6 +6,8 @@ dependencies:
     - field.storage.paragraph.field_icon_tab__icon
     - media.type.icon
     - paragraphs.paragraphs_type.icon_tab
+_core:
+  default_config_hash: UY0HT2xd8HK3q4yxmwkcEBdkCKHxNbsY44rQMFpTiUg
 id: paragraph.icon_tab.field_icon_tab__icon
 field_name: field_icon_tab__icon
 entity_type: paragraph

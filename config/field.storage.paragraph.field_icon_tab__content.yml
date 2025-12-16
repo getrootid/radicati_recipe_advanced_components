@@ -1,16 +1,17 @@
-uuid: 10747f32-c2f6-4448-9cfc-3457044653a0
+uuid: de1eb6c9-8689-423c-8896-a2db43e92886
 langcode: en
 status: true
 dependencies:
   module:
+    - entity_reference_revisions
     - paragraphs
-    - text
 id: paragraph.field_icon_tab__content
 field_name: field_icon_tab__content
 entity_type: paragraph
-type: text_long
-settings: {  }
-module: text
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
 locked: false
 cardinality: 1
 translatable: true

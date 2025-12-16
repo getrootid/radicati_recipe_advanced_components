@@ -5,9 +5,6 @@ dependencies:
   config:
     - core.entity_view_mode.paragraph.tab_label
     - field.field.paragraph.icon_tab.field_icon_tab__content
-    - field.field.paragraph.icon_tab.field_icon_tab__content_button
-    - field.field.paragraph.icon_tab.field_icon_tab__content_media
-    - field.field.paragraph.icon_tab.field_icon_tab__content_title
     - field.field.paragraph.icon_tab.field_icon_tab__icon
     - field.field.paragraph.icon_tab.field_icon_tab__label
     - paragraphs.paragraphs_type.icon_tab
@@ -17,6 +14,8 @@ third_party_settings:
   layout_builder:
     enabled: false
     allow_custom: false
+_core:
+  default_config_hash: SyvaKSxeL8HPj4Yuc353YzAGLlfRzrs5YFI-uUajN5M
 id: paragraph.icon_tab.tab_label
 targetEntityType: paragraph
 bundle: icon_tab
@@ -41,7 +40,4 @@ content:
     region: content
 hidden:
   field_icon_tab__content: true
-  field_icon_tab__content_button: true
-  field_icon_tab__content_media: true
-  field_icon_tab__content_title: true
   search_api_excerpt: true

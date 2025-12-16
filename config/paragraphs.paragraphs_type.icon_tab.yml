@@ -2,6 +2,8 @@ uuid: 1cf1efb9-6065-4fe5-be22-72aea2d2b385
 langcode: en
 status: true
 dependencies: {  }
+_core:
+  default_config_hash: GZ1u-aR2QCLbgZ7cTxwdHfejUT9oy4q0VhlxORt0vHI
 id: icon_tab
 label: 'Icon Tab'
 icon_uuid: null

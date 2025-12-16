@@ -1,22 +1,76 @@
-uuid: 87e02326-c482-4372-a5af-8c77cb469086
+uuid: a0726671-c78f-46f4-8f6f-f57eb433dd3f
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.paragraph.field_icon_tab__content
+    - paragraphs.paragraphs_type.highlight_tab
     - paragraphs.paragraphs_type.icon_tab
   module:
-    - text
+    - entity_reference_revisions
 id: paragraph.icon_tab.field_icon_tab__content
 field_name: field_icon_tab__content
 entity_type: paragraph
 bundle: icon_tab
-label: 'Tab Content'
+label: 'Icon Tab Content'
 description: ''
 required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  allowed_formats: {  }
-field_type: text_long
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      highlight_tab: highlight_tab
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_item:
+        weight: 17
+        enabled: false
+      card_collection_item:
+        weight: 18
+        enabled: false
+      checkerboard_highlight_item:
+        weight: 19
+        enabled: false
+      highlight_tab:
+        weight: 20
+        enabled: true
+      icon_tab:
+        weight: 21
+        enabled: false
+      inline_content_accordions:
+        weight: 22
+        enabled: false
+      inline_content_call_to_action:
+        weight: 23
+        enabled: false
+      inline_content_formatted_text:
+        weight: 24
+        enabled: false
+      inline_content_heading:
+        weight: 25
+        enabled: false
+      inline_content_media_item:
+        weight: 26
+        enabled: false
+      inline_content_quote:
+        weight: 27
+        enabled: false
+      jump_menu_item:
+        weight: 28
+        enabled: false
+      logo_grid_item:
+        weight: 29
+        enabled: false
+      media_item:
+        weight: 30
+        enabled: false
+      number_highlight_item:
+        weight: 31
+        enabled: false
+      statistic_item:
+        weight: 32
+        enabled: false
+field_type: entity_reference_revisions

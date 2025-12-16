@@ -5,6 +5,8 @@ dependencies:
   config:
     - block_content.type.icon_tabs
     - field.storage.block_content.field_setting_alignment
+_core:
+  default_config_hash: LjsbxTEqQ8txsHjaL5r-_oZbf9K112sygunK7Z61Sq4
 id: block_content.icon_tabs.field_setting_alignment
 field_name: field_setting_alignment
 entity_type: block_content

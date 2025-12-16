@@ -1,0 +1,29 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: d92e687e-8293-4453-918b-9f9d4e34cf7b
+  bundle: settings
+  default_langcode: en
+  depends:
+    179e89fc-fa15-48e3-915f-3b5ee78ebbad: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Right
+  weight:
+    -
+      value: 2
+  parent:
+    -
+      entity: 0dfa7aff-36c9-46d4-ae58-2636173cf5cc
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 0

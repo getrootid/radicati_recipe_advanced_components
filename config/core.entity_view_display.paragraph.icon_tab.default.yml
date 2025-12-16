@@ -4,59 +4,43 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.icon_tab.field_icon_tab__content
-    - field.field.paragraph.icon_tab.field_icon_tab__content_button
-    - field.field.paragraph.icon_tab.field_icon_tab__content_media
-    - field.field.paragraph.icon_tab.field_icon_tab__content_title
     - field.field.paragraph.icon_tab.field_icon_tab__icon
     - field.field.paragraph.icon_tab.field_icon_tab__label
     - paragraphs.paragraphs_type.icon_tab
   module:
-    - link
-    - manage_display
-    - text
+    - entity_reference_revisions
+_core:
+  default_config_hash: '-o6pP4b8gXlLARw6y4ghnfPp7QOed9jF_KTH2aOzEGA'
 id: paragraph.icon_tab.default
 targetEntityType: paragraph
 bundle: icon_tab
 mode: default
 content:
   field_icon_tab__content:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 1
-    region: content
-  field_icon_tab__content_button:
-    type: link
+    type: entity_reference_revisions_entity_view
     label: hidden
     settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
+      view_mode: default
+      link: ''
     third_party_settings: {  }
     weight: 2
     region: content
-  field_icon_tab__content_media:
+  field_icon_tab__icon:
     type: entity_reference_entity_view
     label: hidden
     settings:
       view_mode: 1_1_half_width
       link: false
     third_party_settings: {  }
-    weight: 3
+    weight: 1
     region: content
-  field_icon_tab__content_title:
-    type: title
+  field_icon_tab__label:
+    type: string
     label: hidden
     settings:
-      link_to_entity: true
-      tag: h3
+      link_to_entity: false
     third_party_settings: {  }
     weight: 0
     region: content
 hidden:
-  field_icon_tab__icon: true
-  field_icon_tab__label: true
   search_api_excerpt: true

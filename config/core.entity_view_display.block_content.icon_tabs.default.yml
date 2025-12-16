@@ -7,11 +7,15 @@ dependencies:
     - field.field.block_content.icon_tabs.field_component_sub_title
     - field.field.block_content.icon_tabs.field_component_title
     - field.field.block_content.icon_tabs.field_icon_tabs__tabs
+    - field.field.block_content.icon_tabs.field_setting__tabs_position
     - field.field.block_content.icon_tabs.field_setting_alignment
   module:
     - entity_reference_revisions
     - manage_display
+    - nomarkup
     - radicati_base
+_core:
+  default_config_hash: 4rubVEmH6baNpfFpH4qZ1WJEDGaJEqz1wOxQLyy7a9M
 id: block_content.icon_tabs.default
 targetEntityType: block_content
 bundle: icon_tabs
@@ -43,10 +47,23 @@ content:
     third_party_settings: {  }
     weight: 4
     region: content
+  field_setting__tabs_position:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: ''
+    weight: 5
+    region: content
   field_setting_alignment:
     type: rad_tax_setting
     label: hidden
-    settings: {  }
+    settings:
+      use_data_attributes: false
     third_party_settings: {  }
     weight: 3
     region: content

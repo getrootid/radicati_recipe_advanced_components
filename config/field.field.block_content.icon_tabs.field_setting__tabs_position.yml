@@ -1,0 +1,25 @@
+uuid: eb281549-0bfe-44f1-b07e-7dbde32ddfcf
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.icon_tabs
+    - field.storage.block_content.field_setting__tabs_position
+id: block_content.icon_tabs.field_setting__tabs_position
+field_name: field_setting__tabs_position
+entity_type: block_content
+bundle: icon_tabs
+label: 'Setting Tabs Position'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: views
+  handler_settings:
+    view:
+      view_name: radicati_settings_views
+      display_name: entity_reference_8
+      arguments: {  }
+field_type: entity_reference

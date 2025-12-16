@@ -16,6 +16,7 @@
     "drupal/layout_builder_browser": "*",
     "drupal/layout_builder_operation_link": "*",
     "drupal/layout_builder_restrictions": "*",
-    "drupal/text_field_formatter": "*"
+    "drupal/text_field_formatter": "*",
+    "drupal/nomarkup": "*"
   }
 }

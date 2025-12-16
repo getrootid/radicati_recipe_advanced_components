@@ -8,6 +8,8 @@ dependencies:
     - paragraphs.paragraphs_type.icon_tab
   module:
     - entity_reference_revisions
+_core:
+  default_config_hash: x_zqza2xRPBRim0t3V1l-1hkAqSLy_5plG2-1x8f7R8
 id: block_content.icon_tabs.field_icon_tabs__tabs
 field_name: field_icon_tabs__tabs
 entity_type: block_content
