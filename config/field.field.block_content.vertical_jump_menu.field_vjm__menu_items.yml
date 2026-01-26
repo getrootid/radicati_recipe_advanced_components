@@ -1,0 +1,82 @@
+uuid: 45cf7502-4868-40a5-9b6b-7e5918ac4db3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_jump_menu
+    - field.storage.block_content.field_vjm__menu_items
+    - paragraphs.paragraphs_type.vertical_jump_menu_item
+  module:
+    - entity_reference_revisions
+id: block_content.vertical_jump_menu.field_vjm__menu_items
+field_name: field_vjm__menu_items
+entity_type: block_content
+bundle: vertical_jump_menu
+label: 'Menu Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      vertical_jump_menu_item: vertical_jump_menu_item
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_item:
+        weight: 19
+        enabled: false
+      card_collection_item:
+        weight: 20
+        enabled: false
+      checkerboard_highlight_item:
+        weight: 21
+        enabled: false
+      highlight_tab:
+        weight: 22
+        enabled: false
+      icon_grid_item:
+        weight: 23
+        enabled: false
+      icon_tab:
+        weight: 24
+        enabled: false
+      inline_content_accordions:
+        weight: 25
+        enabled: false
+      inline_content_call_to_action:
+        weight: 26
+        enabled: false
+      inline_content_formatted_text:
+        weight: 27
+        enabled: false
+      inline_content_heading:
+        weight: 28
+        enabled: false
+      inline_content_media_item:
+        weight: 29
+        enabled: false
+      inline_content_quote:
+        weight: 30
+        enabled: false
+      jump_menu_item:
+        weight: 31
+        enabled: false
+      logo_grid_item:
+        weight: 32
+        enabled: false
+      media_item:
+        weight: 33
+        enabled: false
+      number_highlight_item:
+        weight: 34
+        enabled: false
+      statistic_item:
+        weight: 35
+        enabled: false
+      vertical_jump_menu_item:
+        weight: 36
+        enabled: true
+field_type: entity_reference_revisions

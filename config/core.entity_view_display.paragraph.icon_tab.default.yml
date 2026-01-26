@@ -4,13 +4,17 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.icon_tab.field_icon_tab__content
+    - field.field.paragraph.icon_tab.field_icon_tab__content_button
+    - field.field.paragraph.icon_tab.field_icon_tab__content_media
+    - field.field.paragraph.icon_tab.field_icon_tab__content_title
     - field.field.paragraph.icon_tab.field_icon_tab__icon
     - field.field.paragraph.icon_tab.field_icon_tab__label
     - paragraphs.paragraphs_type.icon_tab
   module:
     - entity_reference_revisions
+    - nomarkup
 _core:
-  default_config_hash: '-o6pP4b8gXlLARw6y4ghnfPp7QOed9jF_KTH2aOzEGA'
+  default_config_hash: u-msybf7lMfja7UZTOEI5QWS86h6vQkTSMS8_LhabLs
 id: paragraph.icon_tab.default
 targetEntityType: paragraph
 bundle: icon_tab
@@ -22,7 +26,11 @@ content:
     settings:
       view_mode: default
       link: ''
-    third_party_settings: {  }
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: ''
     weight: 2
     region: content
   field_icon_tab__icon:
@@ -31,7 +39,11 @@ content:
     settings:
       view_mode: 1_1_half_width
       link: false
-    third_party_settings: {  }
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: '1'
     weight: 1
     region: content
   field_icon_tab__label:
@@ -39,8 +51,15 @@ content:
     label: hidden
     settings:
       link_to_entity: false
-    third_party_settings: {  }
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: ''
     weight: 0
     region: content
 hidden:
+  field_icon_tab__content_button: true
+  field_icon_tab__content_media: true
+  field_icon_tab__content_title: true
   search_api_excerpt: true

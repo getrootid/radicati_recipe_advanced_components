@@ -5,6 +5,9 @@ dependencies:
   config:
     - core.entity_view_mode.paragraph.preview
     - field.field.paragraph.icon_tab.field_icon_tab__content
+    - field.field.paragraph.icon_tab.field_icon_tab__content_button
+    - field.field.paragraph.icon_tab.field_icon_tab__content_media
+    - field.field.paragraph.icon_tab.field_icon_tab__content_title
     - field.field.paragraph.icon_tab.field_icon_tab__icon
     - field.field.paragraph.icon_tab.field_icon_tab__label
     - paragraphs.paragraphs_type.icon_tab
@@ -15,7 +18,7 @@ third_party_settings:
     enabled: false
     allow_custom: false
 _core:
-  default_config_hash: aqTwTQv1eJgyvDwyzqASceySWjCOMNTANoFysIZ249w
+  default_config_hash: UVn9alMIqzuzIqF4g8yzYmgctcJYoc_1-bcu-Af40bY
 id: paragraph.icon_tab.preview
 targetEntityType: paragraph
 bundle: icon_tab
@@ -40,4 +43,7 @@ content:
     region: content
 hidden:
   field_icon_tab__content: true
+  field_icon_tab__content_button: true
+  field_icon_tab__content_media: true
+  field_icon_tab__content_title: true
   search_api_excerpt: true

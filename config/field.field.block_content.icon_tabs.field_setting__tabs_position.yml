@@ -5,6 +5,8 @@ dependencies:
   config:
     - block_content.type.icon_tabs
     - field.storage.block_content.field_setting__tabs_position
+_core:
+  default_config_hash: YFtM6ugJi3QJ5dWyHrh9Np7kQjvGkuOEmJvDEzNMiOk
 id: block_content.icon_tabs.field_setting__tabs_position
 field_name: field_setting__tabs_position
 entity_type: block_content

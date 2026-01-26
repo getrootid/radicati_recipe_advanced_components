@@ -1,0 +1,22 @@
+uuid: 3e3fd46d-6d07-4693-b1cc-5ce342438a54
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_vjump__section_content
+    - paragraphs.paragraphs_type.vertical_jump_menu_item
+  module:
+    - text
+id: paragraph.vertical_jump_menu_item.field_vjump__section_content
+field_name: field_vjump__section_content
+entity_type: paragraph
+bundle: vertical_jump_menu_item
+label: 'Section Content'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

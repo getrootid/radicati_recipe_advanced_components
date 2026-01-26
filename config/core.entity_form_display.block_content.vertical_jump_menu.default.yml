@@ -1,0 +1,48 @@
+uuid: b2f17688-c5f7-440f-99ae-0ceb2da5bd77
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_jump_menu
+    - field.field.block_content.vertical_jump_menu.field_vjm__menu_items
+  module:
+    - inline_entity_form
+id: block_content.vertical_jump_menu.default
+targetEntityType: block_content
+bundle: vertical_jump_menu
+mode: default
+content:
+  field_vjm__menu_items:
+    type: inline_entity_form_complex
+    weight: 26
+    region: content
+    settings:
+      form_mode: default
+      override_labels: true
+      label_singular: 'Menu Item'
+      label_plural: 'Menu Items'
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
+      collapsible: false
+      collapsed: false
+      revision: false
+      removed_reference: delete
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+hidden: {  }

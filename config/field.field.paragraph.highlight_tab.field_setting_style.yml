@@ -1,0 +1,25 @@
+uuid: 27f49b2d-fc16-4c14-9ddf-60503aace321
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_setting_style
+    - paragraphs.paragraphs_type.highlight_tab
+id: paragraph.highlight_tab.field_setting_style
+field_name: field_setting_style
+entity_type: paragraph
+bundle: highlight_tab
+label: Style
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: views
+  handler_settings:
+    view:
+      view_name: radicati_settings_views
+      display_name: style
+      arguments: {  }
+field_type: entity_reference

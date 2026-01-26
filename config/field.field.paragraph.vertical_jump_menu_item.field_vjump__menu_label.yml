@@ -1,0 +1,19 @@
+uuid: 6c28bc65-c665-4415-bbf6-8cd331681bd9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_vjump__menu_label
+    - paragraphs.paragraphs_type.vertical_jump_menu_item
+id: paragraph.vertical_jump_menu_item.field_vjump__menu_label
+field_name: field_vjump__menu_label
+entity_type: paragraph
+bundle: vertical_jump_menu_item
+label: 'Jump Menu Label'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

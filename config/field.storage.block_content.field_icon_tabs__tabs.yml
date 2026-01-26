@@ -7,7 +7,7 @@ dependencies:
     - entity_reference_revisions
     - paragraphs
 _core:
-  default_config_hash: Qp28jBqBiw0wyhHlaIgc1Bro2lqarTY2JExZHA_SAY0
+  default_config_hash: Kix_XP21w_RAOw_WSqgh4Y7JfsFdhYYg9iWSC9jAbxw
 id: block_content.field_icon_tabs__tabs
 field_name: field_icon_tabs__tabs
 entity_type: block_content

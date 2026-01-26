@@ -5,6 +5,8 @@ dependencies:
   module:
     - block_content
     - taxonomy
+_core:
+  default_config_hash: SEbXTMwlNOKsXiEVCuFXr1ugGlkxU2VTaSIs0WhnaTQ
 id: block_content.field_setting__tabs_position
 field_name: field_setting__tabs_position
 entity_type: block_content

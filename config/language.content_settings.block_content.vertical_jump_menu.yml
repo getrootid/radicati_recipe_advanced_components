@@ -1,0 +1,11 @@
+uuid: 5a58d1b9-501b-4aa2-8623-71138ecd032e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_jump_menu
+id: block_content.vertical_jump_menu
+target_entity_type_id: block_content
+target_bundle: vertical_jump_menu
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,10 @@
+uuid: 84a3b29f-499e-420b-8294-af65856c91ba
+langcode: en
+status: true
+dependencies: {  }
+id: vertical_jump_menu_item
+label: 'Vertical Jump Menu Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

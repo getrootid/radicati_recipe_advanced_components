@@ -11,11 +11,10 @@ dependencies:
     - field.field.block_content.icon_tabs.field_setting_alignment
   module:
     - entity_reference_revisions
-    - manage_display
     - nomarkup
     - radicati_base
 _core:
-  default_config_hash: 4rubVEmH6baNpfFpH4qZ1WJEDGaJEqz1wOxQLyy7a9M
+  default_config_hash: md5SdydUE2c_uNr4dGBzEVID1t8L-_IGpZI5I_CuQfI
 id: block_content.icon_tabs.default
 targetEntityType: block_content
 bundle: icon_tabs
@@ -26,16 +25,23 @@ content:
     label: hidden
     settings:
       link_to_entity: false
-    third_party_settings: {  }
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: ''
     weight: 1
     region: content
   field_component_title:
-    type: title
+    type: string
     label: hidden
     settings:
       link_to_entity: false
-      tag: h2
-    third_party_settings: {  }
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: ''
     weight: 0
     region: content
   field_icon_tabs__tabs:
@@ -44,28 +50,37 @@ content:
     settings:
       view_mode: default
       link: ''
-    third_party_settings: {  }
-    weight: 4
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: ''
+        referenced_entity: ''
+    weight: 2
     region: content
   field_setting__tabs_position:
-    type: entity_reference_label
+    type: rad_tax_setting
     label: hidden
     settings:
-      link: false
+      use_data_attributes: 0
     third_party_settings:
       nomarkup:
         enabled: true
         separator: '|'
         referenced_entity: ''
-    weight: 5
+    weight: 3
     region: content
   field_setting_alignment:
     type: rad_tax_setting
     label: hidden
     settings:
-      use_data_attributes: false
-    third_party_settings: {  }
-    weight: 3
+      use_data_attributes: 0
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: '|'
+        referenced_entity: ''
+    weight: 4
     region: content
 hidden:
+  langcode: true
   search_api_excerpt: true

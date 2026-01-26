@@ -5,7 +5,7 @@ dependencies:
   module:
     - paragraphs
 _core:
-  default_config_hash: dOtTnGen-D-_wzkISKPI4ZOVF-rxGX3VdPN6UhIhwTo
+  default_config_hash: z8rO23Y9kkiooXb0g6UQRGF_ItJbJGv61LQBEkDRXaY
 id: paragraph.tab_label
 label: 'Tab label'
 description: 'Meant to be used as the label of a tabbed component. The part the user selects to activate this tab.'

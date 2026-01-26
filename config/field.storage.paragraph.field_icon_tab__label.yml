@@ -5,7 +5,7 @@ dependencies:
   module:
     - paragraphs
 _core:
-  default_config_hash: mvHpOlbgzZ4vjeqP2s8LXySnGvX_d98gOH1r-3ZKwlA
+  default_config_hash: rLKBd_qrboDXl9AbhAdMOQloeJdrychIXOHDYPlbfOs
 id: paragraph.field_icon_tab__label
 field_name: field_icon_tab__label
 entity_type: paragraph

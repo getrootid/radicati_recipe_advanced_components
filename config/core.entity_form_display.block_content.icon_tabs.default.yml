@@ -13,7 +13,7 @@ dependencies:
     - inline_entity_form
     - radicati_base
 _core:
-  default_config_hash: Kyh_XBlTAxHknCJH1q7D3mmEs4Rq2sC8mndXE2FXUuY
+  default_config_hash: h86Mf_u8hhW0w7JEakJgjEwrZ4WFPBF4f-h7Xvfz2Tc
 id: block_content.icon_tabs.default
 targetEntityType: block_content
 bundle: icon_tabs
@@ -72,5 +72,12 @@ content:
     settings:
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
     third_party_settings: {  }
 hidden: {  }

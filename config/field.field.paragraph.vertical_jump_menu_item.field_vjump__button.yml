@@ -1,0 +1,23 @@
+uuid: a6a27789-43e9-47c1-a8da-93ac59a1b47e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_vjump__button
+    - paragraphs.paragraphs_type.vertical_jump_menu_item
+  module:
+    - link
+id: paragraph.vertical_jump_menu_item.field_vjump__button
+field_name: field_vjump__button
+entity_type: paragraph
+bundle: vertical_jump_menu_item
+label: Button
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

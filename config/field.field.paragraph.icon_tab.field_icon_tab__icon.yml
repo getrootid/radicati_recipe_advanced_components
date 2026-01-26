@@ -7,7 +7,7 @@ dependencies:
     - media.type.icon
     - paragraphs.paragraphs_type.icon_tab
 _core:
-  default_config_hash: UY0HT2xd8HK3q4yxmwkcEBdkCKHxNbsY44rQMFpTiUg
+  default_config_hash: LBVkmYj4OS4OBbxMaxKwUhd0x_afE195027aRsAeWD0
 id: paragraph.icon_tab.field_icon_tab__icon
 field_name: field_icon_tab__icon
 entity_type: paragraph

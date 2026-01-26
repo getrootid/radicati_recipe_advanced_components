@@ -6,7 +6,7 @@ dependencies:
     - block_content.type.icon_tabs
     - field.storage.block_content.field_component_title
 _core:
-  default_config_hash: VkB8vpko1JUdxzIpkvpHDT8Xz7Mpd6B9fIX5hHV2UAQ
+  default_config_hash: 70jAx_D01MJ5eoU24OtjLwCeIjqoZ5Fsf5oUnxSV8_k
 id: block_content.icon_tabs.field_component_title
 field_name: field_component_title
 entity_type: block_content

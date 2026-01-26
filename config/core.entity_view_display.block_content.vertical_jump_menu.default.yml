@@ -1,0 +1,31 @@
+uuid: 68fb9c00-95c6-431a-bde3-6027a7d9e05a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.vertical_jump_menu
+    - field.field.block_content.vertical_jump_menu.field_vjm__menu_items
+  module:
+    - entity_reference_revisions
+    - nomarkup
+id: block_content.vertical_jump_menu.default
+targetEntityType: block_content
+bundle: vertical_jump_menu
+mode: default
+content:
+  field_vjm__menu_items:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      nomarkup:
+        enabled: true
+        separator: ''
+        referenced_entity: ''
+    weight: 0
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

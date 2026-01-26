@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 _core:
-  default_config_hash: im0brXZujIlhH_VKtFazhGdIuSl2GA-LIDIvYA86UJ8
+  default_config_hash: 3XrT7V-9H_lPcaWQAcQCgw-e0uGL-ITGuDjd2bC5MxU
 id: icon_tabs
 block_id: 'inline_block:icon_tabs'
 category: components
